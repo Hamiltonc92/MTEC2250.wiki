@@ -1,1 +1,1 @@
-HW ON SHEET OF PAPER
+[Lending Hand](https://docs.google.com/presentation/d/1rWoh_Z01_ssCuFh49uLyA7_pPs6t8nn61imR3ERW3BI/edit#slide=id.g10162bfc22_0_0)
