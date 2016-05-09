@@ -2,6 +2,7 @@ My three ideas:
 
 1. A suit of armor that enhances strength of the user
 2. A wearable extra pear of arms that can hold lift push and pull objects for you.
+
 Fantasy Idea is:The lending hand- A full metal arm jacket that enhances and records strength.
 
 Who - Lending Hand is for people who need to lift objects they could not normally use without equipment or machinery. The elderly can become more independent when it comes to moving around in their own house.
