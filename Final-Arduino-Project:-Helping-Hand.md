@@ -22,7 +22,7 @@ For my final project, i decided to make a muscle sensor as part of the my "Helpi
 
 **Issues:**
 
-My only issue was making the code that would properly detect muscle tension in your arm. The reason this was so hard was because all the code online was for the muscle sensor but for that specific use not my specific. So i had to read about the muscle sensor online and try to pick and pull pieces of code together to come up with the code i have now.
+My only issue was making the code that would properly detect muscle tension in your arm. The reason this was so hard was because all the code online was for the muscle sensor but for that specific use not my specific. So i had to read about the muscle sensor online and try to pick and pull pieces of code together to come up with the code i have now. Another issue is my second piece of 3d printed brace is not usable because of the arduino and breadboard not fitting and holding on to the brace so instead i have only one piece. The other piece is a jpeg.
 
 **Arduino Code:**
 
