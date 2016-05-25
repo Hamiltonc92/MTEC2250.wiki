@@ -20,6 +20,7 @@ For my final project, i decided to make a muscle sensor as part of the my "Helpi
 My only issue was making the code that would properly detect muscle tension in your arm. The reason this was so hard was because all the code online was for the muscle sensor but for that specific use not my specific. So i had to read about the muscle sensor online and try to pick and pull pieces of code together to come up with the code i have now.
 
 **Arduino Code:**
+
 https://github.com/Hamiltonc92/MTEC2250/blob/master/Helping%20Hand.txt
 
 
