@@ -31,4 +31,10 @@ https://github.com/Hamiltonc92/MTEC2250/blob/master/Helping%20Hand.txt
 
 **Pictures:**
 
+https://github.com/Hamiltonc92/MTEC2250/blob/master/IMG_20160525_145227.jpg
 
+https://github.com/Hamiltonc92/MTEC2250/blob/master/IMG_20160525_144740.jpg
+
+https://github.com/Hamiltonc92/MTEC2250/blob/master/IMG_20160525_144542.jpg
+
+https://github.com/Hamiltonc92/MTEC2250/blob/master/Christopher%20Hamilton%20arm%20brace.jpg
